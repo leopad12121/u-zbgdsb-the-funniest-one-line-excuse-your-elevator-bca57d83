@@ -32,5 +32,7 @@ Original pick:
 "I have carried 41,209 people past floor 6 without thanks, so when 7B pressed both arrows, I stopped and made him breathe his own cologne."
 
 Revised final (tightened "I have carried" to "I've carried", specified
-"between 7 and 8" so the stop is concrete, kept the punchline last):
-"I've carried 41,209 people past floor 6 without thanks, so when 7B pressed both arrows, I stopped between 7 and 8 and made him breathe his own cologne."
+"between 7 and 8" so the stop is concrete, compressed "without thanks" to
+"unthanked", added "again" so 7B is a repeat offender, kept the punchline
+last):
+"I've carried 41,209 people past floor 6 unthanked, so when 7B pressed both arrows again, I stopped between 7 and 8 and made him breathe his own cologne."
